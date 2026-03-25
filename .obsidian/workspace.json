@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Технический долг RS Alabuga.md",
+                "file": "RS Alabuga/Без названия.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Технический долг RS Alabuga"
+              "title": "Без названия"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Технический долг RS Alabuga.md",
+                "file": "RS Alabuga/Без названия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Обратные ссылки для Технический долг RS Alabuga"
+              "title": "Обратные ссылки для Без названия"
             }
           },
           {
@@ -194,6 +194,8 @@
   },
   "active": "bf9f6478eca3a378",
   "lastOpenFiles": [
-    "Технический долг RS Alabuga.md"
+    "RS Alabuga/Технический долг RS Alabuga.md",
+    "RS Alabuga/Без названия.md",
+    "RS Alabuga"
   ]
 }
