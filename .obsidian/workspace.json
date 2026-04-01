@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RS Alabuga/Технический долг RS Alabuga.md",
+                "file": "RS Alabuga/Задачи на 04.2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Технический долг RS Alabuga"
+              "title": "Задачи на 04.2026"
             }
           }
         ],
@@ -209,9 +209,10 @@
   },
   "active": "e30a98612166aca2",
   "lastOpenFiles": [
-    "Черновик.md",
     "RS Alabuga/Задачи на месяц 03.2026.md",
+    "RS Alabuga/Задачи на 04.2026.md",
     "RS Alabuga/Технический долг RS Alabuga.md",
+    "Черновик.md",
     "RS Alabuga"
   ]
 }
