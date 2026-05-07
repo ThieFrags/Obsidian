@@ -87,6 +87,20 @@ Reusability:
 * Before creating new components, hooks, utils, or form fields, check for existing implementations.
 * Prefer extending existing abstractions over creating new ones.
 
+File links / paths:
+
+* When referencing local project files or folders in responses, always provide clickable Markdown links using absolute paths.
+* If the path contains spaces, Cyrillic, or other non-ASCII characters, wrap the link target in angle brackets.
+* Do not URL-encode spaces as `%20` in local file links.
+* Use forward slashes in links when possible.
+* For files, include a line number when relevant.
+* For folders, omit the line number.
+* Correct examples:
+
+  [PassageTemporaryTicketCreateRussianPersonStep.tsx](<C:/Users/Артем Чаругин/Desktop/rs-alabuga-frontend/src/app/modules/temporary-tickets/passage/use-cases/create-public/ui/PassageTemporaryTicketCreateRussianPersonStep.tsx:8>)
+
+  [temporary-tickets](<C:/Users/Артем Чаругин/Desktop/rs-alabuga-frontend/src/app/modules/temporary-tickets>)
+
 When implementing a feature:
 
 1. Determine where it belongs in the current architecture.
