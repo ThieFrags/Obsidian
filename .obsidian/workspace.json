@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RS Alabuga/Что надо сделать.md",
+                "file": "Propmt for AIAgent.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Что надо сделать"
+              "title": "Propmt for AIAgent"
             }
           }
         ],
@@ -207,7 +207,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -223,8 +224,8 @@
   },
   "active": "32650c43ed30b184",
   "lastOpenFiles": [
-    "Propmt for AIAgent.md",
     "RS Alabuga/Что надо сделать.md",
+    "Propmt for AIAgent.md",
     "RS Alabuga/Задачи на 04.2026.md",
     "RS Alabuga/Задачи на месяц 03.2026.md",
     "RS Alabuga/Технический долг RS Alabuga.md",
