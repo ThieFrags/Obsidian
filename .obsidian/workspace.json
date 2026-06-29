@@ -62,19 +62,9 @@
               "icon": "lucide-file",
               "title": "Dirty code"
             }
-          },
-          {
-            "id": "e4482b3b1a3c0dd4",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Новая вкладка"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -246,7 +236,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e4482b3b1a3c0dd4",
+  "active": "4558d9fe0873d30a",
   "lastOpenFiles": [
     "Dirty code.md",
     "RS Alabuga/Задачи на 06.2026.md",
