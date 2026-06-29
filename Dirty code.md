@@ -4,5 +4,8 @@
 У нас есть 2 кода: 
 const getThem<num[ ]> = () => {
 	const list1 = new ArrayList<int [ ]>
-	theList.foreach((item) => item === 4)
+	theList.foreach((item) => {
+		if (item[0] === 4) list1.add(item) 
+	})
+	return list1
 } 
