@@ -3,10 +3,10 @@
 
 У нас есть 2 кода: 
 ```
-const getThem = (): <num[ ]> => {
-	const list1 = new ArrayList<int [ ]>
+const getThem = (): <num[][]> => {
+	const list1: number[][] = []
 	theList.foreach((item) => {
-		if (item[0] === 4) list1.add(item) 
+		if (item[0] === 4) list1.push(item) 
 	})
 	return list1
 } 
