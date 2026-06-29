@@ -2,10 +2,12 @@
 имена должны передавать намерения программиста. Оно должно сообщить почему данная переменная существует, что она делает и как используется.
 
 У нас есть 2 кода: 
-const getThem<num[ ]> = () => {
+```
+const getThem = (): <num[ ]> => {
 	const list1 = new ArrayList<int [ ]>
 	theList.foreach((item) => {
 		if (item[0] === 4) list1.add(item) 
 	})
 	return list1
 } 
+```
