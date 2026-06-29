@@ -55,7 +55,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dirty code.md",
+                "file": "DirtyCode/Dirty code.md",
                 "mode": "source",
                 "source": false
               },
@@ -236,9 +236,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4558d9fe0873d30a",
+  "active": "ce94e6f9da83edf6",
   "lastOpenFiles": [
-    "Dirty code.md",
+    "DirtyCode",
+    "DirtyCode/Dirty code.md",
     "RS Alabuga/Что надо сделать.md",
     "RS Alabuga/Задачи на 06.2026.md",
     "Черновик.md",
