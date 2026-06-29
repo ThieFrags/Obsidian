@@ -25,3 +25,4 @@ const getFlaggedCells = (): <num[][]> => {
 	return flaggedCells
 }
 ```
+Теперь 
