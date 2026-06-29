@@ -5,9 +5,11 @@
 ```
 const getThem = (): <num[][]> => {
 	const list1: number[][] = []
-	theList.foreach((item) => {
-		if (item[0] === 4) list1.push(item) 
+	theList.foreach((item: number[]) => {
+		if (item[0] === 4) {
+			list1.push(item)
+		}
 	})
 	return list1
-} 
+}
 ```
