@@ -4,4 +4,5 @@
 У нас есть 2 кода: 
 const getThem<num[ ]> = () => {
 	const list1 = new ArrayList<int [ ]>
+	theList.foreach((item) => item === 4)
 } 
