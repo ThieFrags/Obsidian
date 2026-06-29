@@ -18,8 +18,9 @@ const getThem = (): <num[][]> => {
 const getFlaggedCells = (): <num[][]> => {
 	const flaggedCells: number[][] = []
 	gameBoard.forEach((cell) => {
-	
-	
+		if (cell[STATUS_VALUE] === FLAGGED) {
+			
+		}
 	})
 }
 ```
