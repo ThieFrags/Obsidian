@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DirtyCode/Dirty code.md",
+                "file": "DirtyCode/Функции.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Dirty code"
+              "title": "Функции"
             }
           }
         ],
@@ -236,10 +236,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ce94e6f9da83edf6",
+  "active": "4558d9fe0873d30a",
   "lastOpenFiles": [
+    "DirtyCode/Глава Один - Содержательные имена.md",
+    "DirtyCode/Функции.md",
     "DirtyCode",
-    "DirtyCode/Dirty code.md",
     "RS Alabuga/Что надо сделать.md",
     "RS Alabuga/Задачи на 06.2026.md",
     "Черновик.md",
