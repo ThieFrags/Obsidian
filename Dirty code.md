@@ -22,6 +22,6 @@ const getFlaggedCells = (): <num[][]> => {
 			flaggedCells.push(cell)
 		}
 	})
-	return 
+	return flaggedCells
 }
 ```
