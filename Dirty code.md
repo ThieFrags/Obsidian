@@ -31,10 +31,11 @@ const getFlaggedCells = (): <num[][]> => {
 const isFlagged = (cell: number[]): boolean => {
 	return cell[STATUS_VALUE] === FLAGGED
 }
+
 ...
 if (cell.isFlagged) {
 			flaggedCells.push(cell)
 		}
 ...
 ```
-Теперь при такой конструкции стало ещё понятнее что происходит
+Теперь при такой конструкции стало ещё понятнее какая логика происходит внутри основного кода. 
