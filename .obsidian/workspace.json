@@ -55,7 +55,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DirtyCode/Глава 1/Объекты и структуры данных.md",
+                "file": "DirtyCode/Глава 1/Объекты и структуры данных/Объекты и структуры данных.md",
                 "mode": "source",
                 "source": false
               },
@@ -236,10 +236,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4558d9fe0873d30a",
+  "active": "ce94e6f9da83edf6",
   "lastOpenFiles": [
+    "DirtyCode/Глава 1/Объекты и структуры данных/Пока хз как назвать.md",
+    "DirtyCode/Глава 1/Объекты и структуры данных/Объекты и структуры данных.md",
+    "DirtyCode/Глава 1/Объекты и структуры данных",
     "DirtyCode/Глава 1/Форматирование.md",
-    "DirtyCode/Глава 1/Объекты и структуры данных.md",
     "DirtyCode/Глава 1/Функции и комментарии.md",
     "Propmt for AIAgent.md",
     "Черновик.md",
