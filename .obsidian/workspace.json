@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DirtyCode/Функции.md",
+                "file": "DirtyCode/Без названия.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Функции"
+              "title": "Без названия"
             }
           }
         ],
@@ -238,8 +238,9 @@
   },
   "active": "4558d9fe0873d30a",
   "lastOpenFiles": [
-    "DirtyCode/Глава Один - Содержательные имена.md",
     "DirtyCode/Функции.md",
+    "DirtyCode/Без названия.md",
+    "DirtyCode/Глава Один - Содержательные имена.md",
     "DirtyCode",
     "RS Alabuga/Что надо сделать.md",
     "RS Alabuga/Задачи на 06.2026.md",
