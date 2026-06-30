@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DirtyCode/Функции.md",
+                "file": "RS Alabuga/Технический долг RS Alabuga.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Функции"
+              "title": "Технический долг RS Alabuga"
             }
           }
         ],
@@ -238,10 +238,11 @@
   },
   "active": "4558d9fe0873d30a",
   "lastOpenFiles": [
-    "DirtyCode/Форматирование.md",
-    "DirtyCode/Функции.md",
+    "DirtyCode/Глава 1/Форматирование.md",
+    "DirtyCode/Глава 1/Функции и комментарии.md",
+    "DirtyCode/Глава 1/Содержательные имена.md",
+    "DirtyCode/Глава 1",
     "RS Alabuga/Задачи на 05.2026.md",
-    "DirtyCode/Глава Один - Содержательные имена.md",
     "DirtyCode",
     "RS Alabuga/Что надо сделать.md",
     "RS Alabuga/Задачи на 06.2026.md",
