@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Propmt for AIAgent.md",
+                "file": "DirtyCode/Глава 1/Форматирование.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Propmt for AIAgent"
+              "title": "Форматирование"
             }
           }
         ],
@@ -238,19 +238,19 @@
   },
   "active": "4558d9fe0873d30a",
   "lastOpenFiles": [
+    "DirtyCode/Глава 1/Функции и комментарии.md",
+    "Propmt for AIAgent.md",
     "Черновик.md",
     "Pasted image 20260610174221.png",
     "RS Alabuga/Что надо сделать.md",
     "RS Alabuga/Технический долг RS Alabuga.md",
     "RS Alabuga/Мэтчинг.md",
     "DirtyCode/Глава 1/Форматирование.md",
-    "DirtyCode/Глава 1/Функции и комментарии.md",
     "DirtyCode/Глава 1/Содержательные имена.md",
     "DirtyCode/Глава 1",
     "RS Alabuga/Задачи на 05.2026.md",
     "DirtyCode",
     "RS Alabuga/Задачи на 06.2026.md",
-    "Propmt for AIAgent.md",
     "RS Alabuga/Задачи на месяц 03.2026.md",
     "RS Alabuga"
   ]
