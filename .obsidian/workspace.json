@@ -117,7 +117,8 @@
               "title": "Закладки"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -236,7 +237,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4558d9fe0873d30a",
+  "active": "0928497b09ba9b56",
   "lastOpenFiles": [
     "DirtyCode/Глава 1/Объекты и структуры данных/ООП и Процедурный код.md",
     "DirtyCode/Глава 1/Объекты и структуры данных/Закон Деметры.md",
