@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DirtyCode/Глава 1/Содержательные имена.md",
+                "file": "DirtyCode/Глава 1/Функции и комментарии.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Содержательные имена"
+              "title": "Функции и комментарии"
             }
           }
         ],
@@ -238,6 +238,7 @@
   },
   "active": "4558d9fe0873d30a",
   "lastOpenFiles": [
+    "DirtyCode/Глава 1/Содержательные имена.md",
     "DirtyCode/Глава 1/Форматирование.md",
     "DirtyCode/Глава 1/Функции и комментарии.md",
     "DirtyCode/Глава 1/Обработка ошибок/try-catch-finally.md",
@@ -245,7 +246,6 @@
     "DirtyCode/Глава 1/Обработка ошибок",
     "DirtyCode/Глава 1/Объекты и структуры данных/Абстракция данных.md",
     "DirtyCode/Глава 1/Объекты и структуры данных/ООП и Процедурный код.md",
-    "DirtyCode/Глава 1/Содержательные имена.md",
     "DirtyCode/Глава 1/Объекты и структуры данных",
     "Propmt for AIAgent.md",
     "Черновик.md",
