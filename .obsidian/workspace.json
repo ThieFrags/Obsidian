@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "БАГИИИ.md",
+                "file": "RS Alabuga/Что надо сделать.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "БАГИИИ"
+              "title": "Что надо сделать"
             }
           }
         ],
@@ -254,8 +254,8 @@
   },
   "active": "0d89da222b6b2c0a",
   "lastOpenFiles": [
-    "RS Alabuga/Что надо сделать.md",
     "БАГИИИ.md",
+    "RS Alabuga/Что надо сделать.md",
     "DirtyCode/Глава 1/Объекты и структуры данных/Закон Деметры.md",
     "DirtyCode/Глава 1/Объекты и структуры данных/ООП и Процедурный код.md",
     "DirtyCode/Глава 1/Форматирование.md",
