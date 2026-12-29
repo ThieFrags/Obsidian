@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "falling-blocks/Задачи.md",
+                "file": "falling-blocks/Проработка/Режимы и вопросы.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Задачи"
+              "title": "Режимы и вопросы"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "falling-blocks/Задачи.md",
+                "file": "falling-blocks/Проработка/Режимы и вопросы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,10 +199,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b6a2b050fdf53b6f",
+  "active": "0f137c4530d9140d",
   "lastOpenFiles": [
+    "falling-blocks/Проработка/Звук и интерфейс.md",
+    "falling-blocks/Задачи.md",
+    "falling-blocks/Проработка/Режимы и вопросы.md",
+    "falling-blocks/Проработка",
     "falling-blocks/Сделано.md",
-    "falling-blocks/Идеи.md",
-    "falling-blocks/Задачи.md"
+    "falling-blocks/Идеи.md"
   ]
 }
