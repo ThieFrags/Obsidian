@@ -1,14 +1,14 @@
 {
   "main": {
-    "id": "3828a9080afec30c",
+    "id": "6badb6e506347274",
     "type": "split",
     "children": [
       {
-        "id": "1e6bfc1af0fcd1d4",
+        "id": "df5042aefb116706",
         "type": "tabs",
         "children": [
           {
-            "id": "0c695817d11e88da",
+            "id": "0f137c4530d9140d",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -23,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "f47e1cd5e5393de7",
+    "id": "9ebd009e802cfd35",
     "type": "split",
     "children": [
       {
-        "id": "3909638ce28fcc98",
+        "id": "ac8bffbce1d8a0ed",
         "type": "tabs",
         "children": [
           {
-            "id": "ce94e6f9da83edf6",
+            "id": "b6a2b050fdf53b6f",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -46,7 +46,7 @@
             }
           },
           {
-            "id": "0928497b09ba9b56",
+            "id": "1a6f5667b5c54dd6",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -63,11 +63,14 @@
             }
           },
           {
-            "id": "57c8a85d9c6ec21a",
+            "id": "2f4c5499ec9e73bf",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Закладки"
             }
@@ -79,20 +82,19 @@
     "width": 300
   },
   "right": {
-    "id": "0cc16fe9b3f1579b",
+    "id": "6e59ccd38b52b513",
     "type": "split",
     "children": [
       {
-        "id": "80a8b2b9e2088d03",
+        "id": "ab36a21d98a89ee2",
         "type": "tabs",
         "children": [
           {
-            "id": "6f9d4fa81e80f83e",
+            "id": "c656acdeed806e73",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "RS Alabuga/Технический долг RS Alabuga.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,11 +104,11 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Обратные ссылки для Технический долг RS Alabuga"
+              "title": "Обратные ссылки"
             }
           },
           {
-            "id": "4107c0bd4afda788",
+            "id": "e1c0d4be52cd9b78",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -119,7 +121,7 @@
             }
           },
           {
-            "id": "91b5e24c223d853b",
+            "id": "6760534a4c26a3f0",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -134,7 +136,7 @@
             }
           },
           {
-            "id": "3f37564d5bfabeee",
+            "id": "2f419497690deb00",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -148,7 +150,7 @@
             }
           },
           {
-            "id": "a25300276cbacdd5",
+            "id": "cb0b2651cf8d86a2",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -160,23 +162,12 @@
               "icon": "lucide-list",
               "title": "Структура"
             }
-          },
-          {
-            "id": "723680f1b1adcea9",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 300,
     "collapsed": true
   },
   "left-ribbon": {
@@ -187,35 +178,13 @@
       "daily-notes:Сегодняшняя заметка": false,
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
-      "bases:Создать новую базу": false,
-      "obsidian-git:Open Git source control": false
+      "bases:Создать новую базу": false
     }
   },
-  "active": "0c695817d11e88da",
+  "active": "0f137c4530d9140d",
   "lastOpenFiles": [
-    "Propmt for AIAgent.md",
-    "Без названия.base",
-    "RS Alabuga/Что надо сделать.md",
-    "Черновик.md",
-    "БАГИИИ.md",
-    "falling-blocks",
-    "DirtyCode/Глава 1/Объекты и структуры данных/Закон Деметры.md",
-    "DirtyCode/Глава 1/Объекты и структуры данных/ООП и Процедурный код.md",
-    "DirtyCode/Глава 1/Форматирование.md",
-    "DirtyCode/Глава 1/Функции и комментарии.md",
-    "DirtyCode/Глава 1/Содержательные имена.md",
-    "DirtyCode/Глава 1/Обработка ошибок/try-catch-finally.md",
-    "DirtyCode/Глава 1/Обработка ошибок",
-    "DirtyCode/Глава 1/Объекты и структуры данных/Абстракция данных.md",
-    "DirtyCode/Глава 1/Объекты и структуры данных",
-    "Pasted image 20260610174221.png",
-    "RS Alabuga/Технический долг RS Alabuga.md",
-    "RS Alabuga/Мэтчинг.md",
-    "DirtyCode/Глава 1",
-    "RS Alabuga/Задачи на 05.2026.md",
-    "DirtyCode",
-    "RS Alabuga/Задачи на 06.2026.md",
-    "RS Alabuga/Задачи на месяц 03.2026.md",
-    "RS Alabuga"
+    "falling-blocks/Сделано.md",
+    "falling-blocks/Задачи.md",
+    "falling-blocks/Идеи.md"
   ]
 }
