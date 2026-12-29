@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "falling-blocks/Проработка/Режимы и вопросы.md",
+                "file": "falling-blocks/Проработка/Аудит чисел.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Режимы и вопросы"
+              "title": "Аудит чисел"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "falling-blocks/Проработка/Режимы и вопросы.md",
+                "file": "falling-blocks/Проработка/Аудит чисел.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,9 +201,14 @@
   },
   "active": "0f137c4530d9140d",
   "lastOpenFiles": [
-    "falling-blocks/Проработка/Звук и интерфейс.md",
+    "falling-blocks/Проработка/Баланс и экономика.md",
+    "falling-blocks/Проработка/Аудит чисел.md",
     "falling-blocks/Задачи.md",
     "falling-blocks/Проработка/Режимы и вопросы.md",
+    "falling-blocks/Проработка/Дуэль с ботом.md",
+    "falling-blocks/Проработка/Головоломки.md",
+    "falling-blocks/Проработка/Шахта.md",
+    "falling-blocks/Проработка/Звук и интерфейс.md",
     "falling-blocks/Проработка",
     "falling-blocks/Сделано.md",
     "falling-blocks/Идеи.md"
