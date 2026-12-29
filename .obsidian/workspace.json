@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "falling-blocks/Задачи.md",
+                "file": "falling-blocks/Проработка/Баланс патч.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Задачи"
+              "title": "Баланс патч"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "falling-blocks/Задачи.md",
+                "file": "falling-blocks/Проработка/Баланс патч.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,12 +201,13 @@
   },
   "active": "0f137c4530d9140d",
   "lastOpenFiles": [
+    "falling-blocks/Проработка/Аудит чисел.md",
+    "falling-blocks/Проработка/Баланс патч.md",
+    "falling-blocks/Задачи.md",
+    "falling-blocks/Идеи.md",
     "falling-blocks/Календарь.md",
     "falling-blocks/Проработка/Режимы и вопросы.md",
-    "falling-blocks/Задачи.md",
     "falling-blocks/Сделано.md",
-    "falling-blocks/Идеи.md",
-    "falling-blocks/Проработка/Аудит чисел.md",
     "falling-blocks/Проработка/UPGRADER.md",
     "falling-blocks/Проработка/Вторая фаза боссов.md",
     "falling-blocks/Проработка/События и сборки.md",
