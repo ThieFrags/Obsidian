@@ -11,10 +11,14 @@
             "id": "fe3f1221398b32cb",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "falling-blocks/Проработка/Новые боссы/Сингулярность.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "Сингулярность"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "falling-blocks/Проработка/Новые боссы/Сингулярность.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -194,7 +199,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b6a2b050fdf53b6f",
+  "active": "fe3f1221398b32cb",
   "lastOpenFiles": [
     "falling-blocks/Журнал историй/Вторая фаза боссов.md",
     "falling-blocks/Проработка/Сложность и причмочки.md",
