@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "falling-blocks/Проработка/Аудит чисел.md",
+                "file": "falling-blocks/Проработка/Вторая фаза боссов.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Аудит чисел"
+              "title": "Вторая фаза боссов"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "falling-blocks/Проработка/Аудит чисел.md",
+                "file": "falling-blocks/Проработка/Вторая фаза боссов.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,23 +199,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b6a2b050fdf53b6f",
+  "active": "0f137c4530d9140d",
   "lastOpenFiles": [
-    "falling-blocks/Проработка/Головоломки.md",
+    "falling-blocks/Проработка/Звук и интерфейс.md",
+    "falling-blocks/Проработка/Вторая фаза боссов.md",
     "falling-blocks/Проработка/Боссы и баланс.md",
+    "falling-blocks/Проработка/Баланс патч.md",
+    "falling-blocks/Проработка/Баланс и экономика.md",
+    "falling-blocks/Проработка/Аудит чисел.md",
+    "falling-blocks/Проработка/Головоломки.md",
     "falling-blocks/Проработка/План мусор в боях.md",
     "falling-blocks/Календарь.md",
-    "falling-blocks/Проработка/Звук и интерфейс.md",
     "falling-blocks/Задачи.md",
     "falling-blocks/Проработка/UPGRADER.md",
     "falling-blocks/Проработка/Шахта.md",
     "falling-blocks/Проработка/События и сборки.md",
     "falling-blocks/Проработка/Режимы и вопросы.md",
     "falling-blocks/Проработка/Дуэль с ботом.md",
-    "falling-blocks/Проработка/Вторая фаза боссов.md",
-    "falling-blocks/Проработка/Баланс патч.md",
-    "falling-blocks/Проработка/Баланс и экономика.md",
-    "falling-blocks/Проработка/Аудит чисел.md",
     "falling-blocks/Идеи.md",
     "falling-blocks/Проработка/sedyxX0aV",
     "falling-blocks/Сделано.md",
