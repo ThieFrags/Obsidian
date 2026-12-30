@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "falling-blocks/Проработка/Звук и интерфейс.md",
+                "file": "falling-blocks/Проработка/Баланс и экономика.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Звук и интерфейс"
+              "title": "Баланс и экономика"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "falling-blocks/Проработка/Звук и интерфейс.md",
+                "file": "falling-blocks/Проработка/Баланс и экономика.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,6 +201,8 @@
   },
   "active": "0f137c4530d9140d",
   "lastOpenFiles": [
+    "falling-blocks/Проработка/Проработка.md",
+    "falling-blocks/Проработка/Звук и интерфейс.md",
     "falling-blocks/Проработка/Дуэль с ботом.md",
     "falling-blocks/Проработка/Головоломки.md",
     "falling-blocks/Проработка/Вторая фаза боссов.md",
@@ -213,7 +215,6 @@
     "falling-blocks/Календарь.md",
     "falling-blocks/Сделано.md",
     "falling-blocks/Журнал историй/Баланс патч.md",
-    "falling-blocks/Проработка/Проработка.md",
     "falling-blocks/Журнал историй/Журнал историй.md",
     "falling-blocks/Журнал историй/Реже причмочки.md",
     "falling-blocks/Журнал историй/Интерфейс партии.md",
@@ -227,7 +228,6 @@
     "falling-blocks/Проработка/События и сборки.md",
     "falling-blocks/Проработка/Сложность и причмочки.md",
     "falling-blocks/Проработка/Режимы и вопросы.md",
-    "falling-blocks/Проработка/Звук и интерфейс.md",
     "falling-blocks/Проработка/sedyxX0aV",
     "falling-blocks/Проработка"
   ]
